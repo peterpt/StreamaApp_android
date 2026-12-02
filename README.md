@@ -1,6 +1,7 @@
 # Streama for Android
 
 A native Android client for [Streama](https://github.com/streamaserver/streama), the self-hosted media streaming server. Browse your movies, shows and videos, continue where you left off, and watch with subtitles, all from your phone or tablet, without opening Streama's web page.
+<img width="720" height="1640" alt="image" src="https://github.com/user-attachments/assets/00e4436c-e562-439b-9f38-387d3069f875" />
 
 - Android **5.0 (API 21) and up**: tested on Android 15 (Xiaomi Redmi) and Android 7.1 (Nexus 7)
 - Built from the command line: **no Android Studio needed**
